@@ -28,21 +28,21 @@ classifiers=[
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     ]
 
 authors = [{name="Karl Voit", email="tools@Karl-Voit.at"}]
 license = "GPL-3.0-or-later"
-requires-python = ">=3.10"  # see https://devguide.python.org/versions/
+requires-python = ">=3.11"  # see https://devguide.python.org/versions/
 dependencies = [
-    "clint>=0.5.1",
-    "colorama>=0.4.6",
-    "pyreadline3>=3.5.4",
-    "pypiwin32; sys_platform == 'win32'",
+    "clint==0.5.1",
+    "colorama==0.4.6",
+    "pyreadline3==3.5.6",
+    "pypiwin32==223; sys_platform == 'win32'",
 ]
 
 [tool.setuptools.packages.find]
@@ -57,7 +57,7 @@ Issues = "https://github.com/novoid/filetags/issues"
 filetags="filetags:main"
 
 [build-system]
-requires = ["setuptools>=77.0"]
+requires = ["setuptools==84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [[tool.uv.index]]
