@@ -2,8 +2,6 @@ name: CI_pytest_filetags
 
 # name    : CI_pytest_filetags.yml
 # purpose : regularly run pytest on filetags
-# date    : [2026-02-23 Mon]
-# edit    :
 
 on:
   push:
@@ -22,8 +20,11 @@ jobs:
       matrix:
         # a factorial test of explicitly defined GitHub runner images
         # https://github.com/actions/runner-images?tab=readme-ov-file#available-images
-        os: [ubuntu-latest, windows-latest, macos-latest]
-        python-version: ["3.14"]
+
+        # special caution about GH osrunners macos because of current scarcity
+        # https://github.com/orgs/community/discussions/211885
+        os: [ubuntu-latest, windows-latest, macos-15]  # macos-latest]
+        python-version: ["3.x"]
     runs-on: ${{ matrix.os }}
 
     timeout-minutes: 5  # individual timeout per job
