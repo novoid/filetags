@@ -41,7 +41,7 @@ requires-python = ">=3.11"  # see https://devguide.python.org/versions/
 dependencies = [
     "clint==0.5.1",
     "colorama==0.4.6",
-    "pyreadline3==3.5.6",
+    "pyreadline3==3.6.1",
     "pypiwin32==223; sys_platform == 'win32'",
 ]
 
